@@ -1,0 +1,46 @@
+
+## 1. New account creation, log in, log out, and guest/demo login
+- Users can sign up, log in, and log out.
+- Users can use a demo log in to try the site.
+- Users can't use any features without first logging in
+- Logged out users are directed to a login landing page.
+- Logged in users are directed to their profile page which displays their account settings as well as their active tasks/projects.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## 2. Hosting on Heroku
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## 3. Projects
+- View list of projects
+- Create a new project
+- Update a project name/team
+- Delete a project
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## 4. Tasks
+- View a list of tasks on a project
+- Create a new task for a project
+- Update a tasks name, details, etc
+- Assign team member to a task
+- Delete tasks from a project
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## 5. Teams 
+- View team members for a project
+- Create a team within a project
+- Add users to a team
+- Remove users from a team
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## 6. User Profile Page
+- Make the main page after log in the logged in user's profile page 
+- Have a section to view and update user settings 
+- Have a section to view a summary of a users active tasks/projects
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
