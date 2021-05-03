@@ -18,7 +18,7 @@ This page displays a signup form.
 When logged in, this page displays the user's portfolio info, including the users balance, active trades, watchlist and financial news.
 
 When not logged in, this page redirects to the login page.
-- GET /signup
+- GET /login
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
