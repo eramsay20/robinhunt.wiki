@@ -1,15 +1,17 @@
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
 # GET ROUTES
-## Portfolio Page - Symbol Search (Nav Bar)
-### A logged in user may search for a stock by symbol, name or ISIN
+## Portfolio Page 
+
+### Symbol Search (Nav Bar)
+A logged in user may search for a stock by symbol, name or ISIN
   - GET api/search/:query  | https://finnhub.io/docs/api/symbol-search
 
-### Grab cash balance from Portfolio table to store in redux state
+### Cash Balance
 A logged in user can see their tradeable cash balance stored in their portfolio table
   - GET api/portfolio
 
-### Grab open Trade positions from Trade table
+### Open Trades
 A logged in user can see their open trade positions and value
   - GET api/trades
     - ... 
@@ -20,20 +22,24 @@ A logged in user can see their open trade positions and value
     - then, calculate total portfolio value by aggregating position value of each holding on frontend/redux
     - then, render portfolio value line chart (? STRETCH)
 
-### Grab watchlist tickers (? STRETCH)
+### Watchlist (? STRETCH)
+A logged in user can easily navigate to the assets they follow in a watch list
   - GET api/watchlists/:watchlist_id
    
-### Grab market news(? STRETCH)
+### Market News (? STRETCH)
+A logged in user can view new market news towards the bottom of their portfolio page
   - GET api/news
-    - grab from Finnhub | https://finnhub.io/docs/api/market-news
+  - grab from Finnhub | https://finnhub.io/docs/api/market-news
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-# Render Asset/Stock Page
+## Asset/Stock Page
+
+### Load page for a selected asset/stock
+A user can search for a ticker in the search bar, which will redirect to the ticker's page
  - GET api/stocks/:ticker 
 
-### Finnhub API calls (3rd party financial data API)
+### Finnhub API Calls (3rd party financial data API)
 - grab historical data && subscribe to websocket for given ticker | https://finnhub.io/docs/api/websocket-trades
 - grab company summary data | https://finnhub.io/docs/api/company-profile2
 - grab company news (?) | https://finnhub.io/docs/api/company-news
@@ -49,6 +55,9 @@ A logged in user can see their open trade positions and value
 ### Add trade to portfolio (? STRETCH)
   - POST api/trades
 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 -------------- DELETE ROUTES --------------
 
 ### Delete watchlist (? STRETCH)
