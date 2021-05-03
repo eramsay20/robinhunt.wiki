@@ -19,20 +19,12 @@
 
 ![Home](https://github.com/eramsay20/robinhunt/blob/main/assets/portfolio_page.png?raw=true)
 
-## 3. Project Page
-- The project page will house a table of assignable task as shown below
-- The nav bar will replace the page title (i.e. Home) with the name/icon for the selected project page, but otherwise stays the same
-- A button will be available to add a new task, which will show an empty row at the bottom of the project task table to complete. This 'row' will actually be a mini-form that accepts a title, assignee, and due date for a task and submits on clicking enter. 
+## 3. Asset/Stock Page
+- The stock page will house a real-time financial chart linked for the selected stock
+- Below the chart will be more summary level info about the company assigned to the stock ticker
+- The righthand side will display an order window with the ability to select a quantity and confirm a mock purchase/sale order 
 
-![Project](https://github.com/eramsay20/relay/blob/master/assets/project_task_table.png?raw=true)
-
-## 4. Task Modal
-- When clicking on a task from a project's task table, a modal pops up on the righthand side like in the image below
-- This modal will have options to complete/delete the task at the top
-- It will show the details of the task, including a 'description' section that is hidden from the table summary
-- Team members will have the ability to add/update/delete their own comments to the task from here
-
-![Task](https://github.com/eramsay20/relay/blob/master/assets/task_modal.png?raw=true)
+![STOCK PAGE](https://github.com/eramsay20/robinhunt/blob/main/assets/symbol_page.png?raw=true)
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
