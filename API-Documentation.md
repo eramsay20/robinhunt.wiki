@@ -1,9 +1,8 @@
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-# GET 
------------------------
+# GET Routes
 
-Portfolio Page 
+## Portfolio Page 
 
 ### Symbol Search (Nav Bar)
 A logged in user may search for a stock by symbol, name or ISIN
@@ -57,9 +56,8 @@ A logged in user can see their open trade positions and value
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-# POST Routes
 
------------------------
+# POST Routes
 
 ### Add ticker to watchlist (? STRETCH)
   - POST api/watchlists/:watchlist_id/stocks/:ticker
@@ -73,8 +71,6 @@ A logged in user can see their open trade positions and value
 
 
 # DELETE Routes
-
------------------------
 
 ### Delete watchlist (? STRETCH)
   - DELETE api/watchlists/:watchlist_id
