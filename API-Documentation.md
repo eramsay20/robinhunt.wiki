@@ -1,11 +1,8 @@
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
--------------- GET ROUTES --------------
-
-# Render Home/Portfolio Page
-
-## Symbol Search (Nav Bar)
-A logged in user may search for a stock by symbol, name or ISIN
+# GET ROUTES
+## Portfolio Page - Symbol Search (Nav Bar)
+### A logged in user may search for a stock by symbol, name or ISIN
   - GET api/search/:query  | https://finnhub.io/docs/api/symbol-search
 
 ### Grab cash balance from Portfolio table to store in redux state
