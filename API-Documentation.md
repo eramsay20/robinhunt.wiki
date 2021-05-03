@@ -1,24 +1,24 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## Asset/Stock Page
+## Render Asset/Stock Page
 
-### Websocket - Last Price Updates
-- A logged in user can render a page showing a stock chart with real-time price updates
-  - GET api/stocks/:ticker 
-  - websocket: https://finnhub.io/docs/api/websocket-trades
+> ### Local API Calls
+> - GET api/stocks/:ticker 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+> ### Finnhub API calls (3rd party financial data API)
+> - grab partial historical chart data && subscribe to websocket for given ticker | https://finnhub.io/docs/api/websocket-trades
+> - grab company summary data | https://finnhub.io/docs/api/company-profile2
+> - grab company news (?) | https://finnhub.io/docs/api/company-news
 
-### Company Profile
-- A logged in user may add, view, update and delete projects
-  - POST api/projects (create new project when submitting project form)
 
-  - GET api/projects/:project_id  (include Task, Comment tables in fetch to save in redux)
-  - PUT api/projects/:project_id
-  - DELETE api/projects/:project_id
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+### Symbol Search
+- A logged in user may search for a stock by symbol, name or ISIN
+  - GET api/search/:query  | https://finnhub.io/docs/api/symbol-search
+
 
 ### Tasks
 - A logged in user may add, update and delete tasks show in a project they're a member of dynamically by clicking into the table
