@@ -16,9 +16,9 @@ COMING SOON!
 
 [Database Schema](https://github.com/eramsay20/robinhunt/wiki/Database-Schema)
 
-[User Stories](#)
+[Frontend Routes](https://github.com/eramsay20/robinhunt/wiki/Frontend-Routes)
 
-[Frontend Routes](#)
+[User Stories](#)
 
 [API Documentation](#)
 
