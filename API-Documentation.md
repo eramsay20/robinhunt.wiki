@@ -7,7 +7,7 @@ This web app uses the following API routes to dynamically update the page to cre
  - GET api/stocks/:ticker 
 
 ### Finnhub API calls (3rd party financial data API)
-- grab partial historical chart data && subscribe to websocket for given ticker | https://finnhub.io/docs/api/websocket-trades
+- grab historical data && subscribe to websocket for given ticker | https://finnhub.io/docs/api/websocket-trades
 - grab company summary data | https://finnhub.io/docs/api/company-profile2
 - grab company news (?) | https://finnhub.io/docs/api/company-news
 
