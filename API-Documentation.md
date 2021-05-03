@@ -4,48 +4,48 @@ This web app uses the following API routes to dynamically update the page to cre
 
 -----------------------
 
-> ## Portfolio Page 
+## Portfolio Page 
 
-> ### Symbol Search (Nav Bar)
-> A logged in user may search for a stock by symbol, name or ISIN
->   - GET api/search/:query  | https://finnhub.io/docs/api/symbol-search
+### Symbol Search (Nav Bar)
+A logged in user may search for a stock by symbol, name or ISIN
+  - GET api/search/:query  | https://finnhub.io/docs/api/symbol-search
 
-> ### Cash Balance
-> A logged in user can see their tradeable cash balance stored in their portfolio table
->   - GET api/portfolio
+### Cash Balance
+A logged in user can see their tradeable cash balance stored in their portfolio table
+  - GET api/portfolio
 
-> ### Open Trades
-> A logged in user can see their open trade positions and value
->   - GET api/trades
->     - ... 
->     - MVP: show open positions (ticker, price, vol) ... OR
->     - STRETCH: fetch pricing data for each trade symbol with an open position on Trade table(? stretch)
->     - ...
->     - then, reduce/aggregate trades with the same symbol for display of each unique position on frontend/redux
->     - then, calculate total portfolio value by aggregating position value of each holding on frontend/redux
->     - then, render portfolio value line chart (? STRETCH)
+### Open Trades
+A logged in user can see their open trade positions and value
+ - GET api/trades
+   - ... 
+   - MVP: show open positions (ticker, price, vol) ... OR
+   - STRETCH: fetch pricing data for each trade symbol with an open position on Trade table(? stretch)
+   - ...
+   - then, reduce/aggregate trades with the same symbol for display of each unique position on frontend/redux
+   - then, calculate total portfolio value by aggregating position value of each holding on frontend/redux
+   - then, render portfolio value line chart (? STRETCH)
 
-> ### Watchlist (? STRETCH)
-> A logged in user can easily navigate to the assets they follow in a watch list
->   - GET api/watchlists/:watchlist_id
->    
-> ### Market News (? STRETCH)
-> A logged in user can view new market news towards the bottom of their portfolio page
->   - GET api/news
->   - grab from Finnhub | https://finnhub.io/docs/api/market-news
+ ### Watchlist (? STRETCH)
+ A logged in user can easily navigate to the assets they follow in a watch list
+   - GET api/watchlists/:watchlist_id
+    
+ ### Market News (? STRETCH)
+ A logged in user can view new market news towards the bottom of their portfolio page
+   - GET api/news
+   - grab from Finnhub | https://finnhub.io/docs/api/market-news
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Asset/Stock Page
 
-> ### Load page for a selected asset/stock
-> A user can search for a ticker in the search bar, which will redirect to the ticker's page
->  - GET api/stocks/:ticker 
+ ### Load page for a selected asset/stock
+ A user can search for a ticker in the search bar, which will redirect to the ticker's page
+  - GET api/stocks/:ticker 
 
-> ### Finnhub API Calls (3rd party financial data API)
-> - grab historical data && subscribe to websocket for given ticker | https://finnhub.io/docs/api/websocket-trades
-> - grab company summary data | https://finnhub.io/docs/api/company-profile2
-> - grab company news (?) | https://finnhub.io/docs/api/company-news
+ ### Finnhub API Calls (3rd party financial data API)
+ - grab historical data && subscribe to websocket for given ticker | https://finnhub.io/docs/api/websocket-trades
+ - grab company summary data | https://finnhub.io/docs/api/company-profile2
+ - grab company news (?) | https://finnhub.io/docs/api/company-news
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
