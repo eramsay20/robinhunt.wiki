@@ -1,3 +1,6 @@
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 # Tech Prerequisites
 ## 1. New account creation, log in, log out, and guest/demo login
 - Users can sign up, log in, and log out.
@@ -5,8 +8,6 @@
 - Users can't use any features without first logging in
 - Logged out users are directed to a login landing page.
 - Logged in users are directed to their profile page which displays their account settings as well as their active tasks/projects.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## 2. Hosting on Heroku
 
