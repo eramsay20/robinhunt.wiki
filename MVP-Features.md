@@ -12,35 +12,36 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## 3. Projects
-- View list of projects
-- Create a new project
-- Update a project name/team
-- Delete a project
+## 3. Portfolio Dashboard
+- View porfolio, cash balance
+- See display of portfolio performance over time
+- View watchlist
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## 4. Tasks
-- View a list of tasks on a project
-- Create a new task for a project
-- Update a tasks name, details, etc
-- Assign team member to a task
-- Delete tasks from a project
+## 4. Asset / Stock Detail
+- Render real-time chart of a given asset/stock ticker
+- Display summary level details for the selected asset
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## 5. Teams 
-- View team members for a project
-- Create a team within a project
-- Add users to a team
-- Remove users from a team
+## 5. Watchlist
+- Create custom lists of assets/stocks to 'follow'
+- Be able to add/remove assets from the watchlist
+- Be able to delete a watchlist
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## 6. User Profile Page
-- Make the main page after log in the logged in user's profile page 
-- Have a section to view and update user settings 
-- Have a section to view a summary of a users active tasks/projects
+## 6. Asset/Stock Search
+- Show dynamic search results  
+- Selecting an asset/stock result redirects to the selected assets page 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## 7. Mock Buy/Sell Trade Execution (STRETCH)
+- Be able to select buy/sell trade type and enter a desired quantity  
+- Increments/decrements portfolio cash balance by trade total
+- Add / remove trade info to/from user portfolio summary
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
