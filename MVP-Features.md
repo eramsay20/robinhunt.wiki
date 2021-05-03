@@ -1,4 +1,4 @@
-
+# Shell Tech Prerequisites
 ## 1. New account creation, log in, log out, and guest/demo login
 - Users can sign up, log in, and log out.
 - Users can use a demo log in to try the site.
@@ -11,7 +11,9 @@
 ## 2. Hosting on Heroku
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
+# CORE MVPs
 ## 3. Portfolio Dashboard
 - View porfolio, cash balance
 - See display of portfolio performance over time
@@ -31,8 +33,9 @@
 - Selecting an asset/stock result redirects to the selected assets page 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-----------------------------------------------
+# Stretch Goals
 
 ## 6. Watchlist (STRETCH)
 - Create custom lists of assets/stocks to 'follow'
