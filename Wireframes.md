@@ -7,7 +7,7 @@
 - Users will have an option to sign up if they do not yet have an account that directs then to a sign up form instead
 - Users will have an option to log in as a demo user
 
-![Splash](https://github.com/eramsay20/robinhunt/blob/main/assets/login_splash_page.png?raw=true)
+![Splash](https://github.com/eramsay20/robinhunt/blob/main/assets/splash_page.png?raw=true)
 
 ## 2. Home Page
 - Once logged in, the user will be directed to a home page shown below
