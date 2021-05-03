@@ -48,11 +48,14 @@ A logged in user can see their open trade positions and value
  A user can search for a ticker in the search bar, which will redirect to the ticker's page
   - GET api/stocks/:ticker 
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
  ### Finnhub API Calls (3rd party financial data API)
  - grab historical data && subscribe to websocket for given ticker | https://finnhub.io/docs/api/websocket-trades
  - grab company summary data | https://finnhub.io/docs/api/company-profile2
  - grab company news (?) | https://finnhub.io/docs/api/company-news
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
@@ -66,6 +69,7 @@ A logged in user can see their open trade positions and value
   - POST api/trades
 
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
