@@ -3,15 +3,19 @@ This web app uses the following API routes to dynamically update the page to cre
 # GET 
 -----------------------
 
-## Portfolio Page 
+Portfolio Page 
 
 ### Symbol Search (Nav Bar)
 A logged in user may search for a stock by symbol, name or ISIN
   - GET api/search/:query  | https://finnhub.io/docs/api/symbol-search
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 ### Cash Balance
 A logged in user can see their tradeable cash balance stored in their portfolio table
   - GET api/portfolio
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ### Open Trades
 A logged in user can see their open trade positions and value
@@ -24,10 +28,14 @@ A logged in user can see their open trade positions and value
    - then, calculate total portfolio value by aggregating position value of each holding on frontend/redux
    - then, render portfolio value line chart (? STRETCH)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
  ### Watchlist (? STRETCH)
  A logged in user can easily navigate to the assets they follow in a watch list
    - GET api/watchlists/:watchlist_id
     
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
  ### Market News (? STRETCH)
  A logged in user can view new market news towards the bottom of their portfolio page
    - GET api/news
