@@ -9,12 +9,13 @@
 
 ![Splash](https://github.com/eramsay20/robinhunt/blob/main/assets/splash_page.png?raw=true)
 
-## 2. Home Page
+## 2. Home/Portfolio Page
 - Once logged in, the user will be directed to a home page shown below
-- The sidebar on the left and nav bar at the top will be present on all pages (apart from login/signup splash pages)
-- The nav bar on the home page will show the profile image, their name and email in the top right
-- The side bar will show links to their home page, tasks, and projects, as well as team summary where they can add/remove team members.
-- The main page content will show two sections; one for their active tasks, another for their active projects of which they're a team member 
+- The search bar embedded within the nav bar will use a 3rd part API to return valid asset tickers
+- The user will be able to see their portfolio holdings, and a chart of their portfolio's historical performance(? stretch)
+- Below the chart the user can view each of their portfolio items, showing for each the ticker, entry price, & volume
+- The watchlist will render navlinks with tickers the user has previously added to their list
+- Below portfolio holdings will be a dynamic list of market news via a Finnhub Market News API call (?STRETCH)
 
 ![Home](https://github.com/eramsay20/robinhunt/blob/main/assets/portfolio_page.png?raw=true)
 
