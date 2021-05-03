@@ -1,6 +1,9 @@
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-# GET ROUTES
+# GET Routes
+
+-----------------------
+
 ## Portfolio Page 
 
 ### Symbol Search (Nav Bar)
@@ -47,7 +50,9 @@ A user can search for a ticker in the search bar, which will redirect to the tic
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
--------------- POST ROUTES --------------
+# POST Routes
+
+-----------------------
 
 ### Add ticker to watchlist (? STRETCH)
   - POST api/watchlists/:watchlist_id/stocks/:ticker
@@ -58,7 +63,11 @@ A user can search for a ticker in the search bar, which will redirect to the tic
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
--------------- DELETE ROUTES --------------
+
+
+# DELETE Routes
+
+-----------------------
 
 ### Delete watchlist (? STRETCH)
   - DELETE api/watchlists/:watchlist_id
