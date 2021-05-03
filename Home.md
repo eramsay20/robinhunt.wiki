@@ -12,7 +12,7 @@ COMING SOON!
 
 
 ## Planning Phase
-[MVP Features](#)
+[MVP Features](https://github.com/eramsay20/robinhunt/wiki/MVP-Features)
 
 [Database Schema](#)
 
