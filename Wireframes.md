@@ -16,7 +16,7 @@
 - The side bar will show links to their home page, tasks, and projects, as well as team summary where they can add/remove team members.
 - The main page content will show two sections; one for their active tasks, another for their active projects of which they're a team member 
 
-![Home](https://github.com/eramsay20/relay/blob/master/assets/home_profile.png?raw=true)
+![Home](https://github.com/eramsay20/robinhunt/blob/main/assets/portfolio_page.png?raw=true)
 
 ## 3. Project Page
 - The project page will house a table of assignable task as shown below
