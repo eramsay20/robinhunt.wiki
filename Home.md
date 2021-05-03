@@ -18,11 +18,9 @@ COMING SOON!
 
 [Frontend Routes](https://github.com/eramsay20/robinhunt/wiki/Frontend-Routes)
 
-[User Stories](#)
+[API Documentation](https://github.com/eramsay20/robinhunt/wiki/API-Documentation)
 
-[API Documentation](#)
-
-[Wireframes](#)
+[User Stories & Wireframes](https://github.com/eramsay20/robinhunt/wiki/Wireframes)
 
 [CSS Style Guide](https://github.com/eramsay20/robinhunt/wiki/CSS-Style-Guide)
 
