@@ -26,16 +26,18 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## 5. Watchlist
-- Create custom lists of assets/stocks to 'follow'
-- Be able to add/remove assets from the watchlist
-- Be able to delete a watchlist
+## 5. Asset/Stock Search
+- Show dynamic search results  
+- Selecting an asset/stock result redirects to the selected assets page 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## 6. Asset/Stock Search
-- Show dynamic search results  
-- Selecting an asset/stock result redirects to the selected assets page 
+----------------------------------------------
+
+## 6. Watchlist (STRETCH)
+- Create custom lists of assets/stocks to 'follow'
+- Be able to add/remove assets from the watchlist
+- Be able to delete a watchlist
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
