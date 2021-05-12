@@ -1,13 +1,13 @@
 ![banner](https://github.com/eramsay20/robinhunt/blob/main/assets/banner.png?raw=true)
 
 ## Welcome to the Robinhunt wiki! 
-***Robinhunt*** is a clone of [Robinhood](https://www.robinhood.com/) that focuses on providing a commission-free stock and cryptocurrency trading platform to its users. 
+***Robinhunt*** is a clone of the popular [Robinhood](https://www.robinhood.com/)app that focuses on providing a commission-free stock trading platform to its users. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Live Project
-COMING SOON!
+![Robinhunt](https://robinhunt.herokuapp.com/)
 
 
 
